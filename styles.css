@@ -1,0 +1,199 @@
+.home {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #FFFFF0, #FDFBF7);
+}
+
+.nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    /* Clean solid color for consistent navbar coloring */
+    background-color: #333;
+    /* If you want a glass effect later, enable the block below */
+    /* background: rgba(19, 0, 0, 0.25);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 1px solid rgba(20, 1, 1, 0.3); */
+
+    padding: 1em;
+    border-radius: 100px;
+    
+}
+
+
+/* For when you add a logo later */
+.nav .logo{
+    display: flex;
+    align-items: center;
+}
+
+/* Optional wrapper for links on the right (recommended to add later) */
+.nav .nav-links{
+    
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+/* Nav link styling (prevents default blue/underlined look) */
+.nav a{
+    color: #fff;
+    text-decoration: none;
+    font: 1rem 'Arial', sans-serif;
+}
+
+.nav a:hover{
+    opacity: 0.85;
+}
+
+.cards{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1em;
+    justify-content: center;
+}
+
+/* Page content */
+.content{
+    padding: 2rem 1rem;
+}
+
+/* Accordion card */
+.accordion{
+    max-width: 980px;
+    margin: 0 auto;
+}
+
+.accordion-item{
+    background: rgba(255,255,255,0.75);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    border: 1px solid rgba(0,0,0,0.08);
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+.accordion-summary{
+    cursor: pointer;
+    list-style: none;
+}
+
+/* Remove default marker */
+.accordion-summary::-webkit-details-marker{
+    display: none;
+}
+
+.accordion-summary-title{
+    display: inline-block;
+    padding-right: 0.25rem;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #111;
+}
+
+.accordion-chevron{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.75rem;
+    height: 1.75rem;
+    border-radius: 10px;
+    background: rgba(0,0,0,0.06);
+    color: #111;
+    margin-right: 0.25rem;
+    font-size: 1rem;
+    line-height: 1;
+}
+
+/* Make summary clickable area nicely padded */
+.accordion-summary{
+    list-style: none;
+    padding: 1rem 1.25rem;
+}
+
+
+.accordion-body{
+    padding: 0;
+}
+
+.accordion-grid{
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 0;
+    align-items: stretch;
+}
+
+.accordion-left{
+    padding: 1.25rem;
+    background: rgba(0,0,0,0.03);
+}
+
+.profile-pic{
+    width: 100%;
+    height: auto;
+    border-radius: 14px;
+    display: block;
+}
+
+.accordion-right{
+    padding: 1.25rem 1.5rem;
+}
+
+.accordion-heading{
+    margin: 0 0 0.5rem 0;
+    font-size: 1.5rem;
+    color: #111;
+}
+
+.accordion-text{
+    margin: 0 0 1rem 0;
+    color: #333;
+    line-height: 1.5;
+}
+
+.accordion-bullets{
+    margin: 0 0 1.25rem 0;
+    padding-left: 1.1rem;
+    color: #222;
+}
+
+.accordion-actions{
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.btn{
+    display: inline-block;
+    padding: 0.65rem 1rem;
+    border-radius: 12px;
+    background: #333;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.btn:hover{
+    opacity: 0.9;
+}
+
+.btn-secondary{
+    background: rgba(255,255,255,0.35);
+    border: 1px solid rgba(0,0,0,0.12);
+    color: #111;
+}
+
+/* Responsive */
+@media (max-width: 720px){
+    .accordion-grid{
+        grid-template-columns: 1fr;
+    }
+    .accordion-left{
+        padding-bottom: 0.75rem;
+    }
+}
+
